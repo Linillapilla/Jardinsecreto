@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: 'Capriola', sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Fredoka', sans-serif;
+  }
+}
+
+@layer components {
+  .stitch-card {
+    @apply bg-surface-container-lowest border-2 border-b-4 border-on-surface rounded-lg transition-all duration-state-change ease-state-change;
+  }
+
+  .stitch-card-soft {
+    @apply bg-surface-container-low border-2 border-outline-variant rounded-lg transition-all duration-state-change ease-state-change;
+  }
+
+  .stitch-btn-primary {
+    @apply bg-primary text-on-primary border-2 border-b-4 border-on-surface rounded-md font-label text-label-lg px-4 py-3 flex items-center justify-center gap-2 transition-all duration-state-change ease-state-change active:translate-y-0.5 active:border-b-2 disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .stitch-btn-secondary {
+    @apply bg-secondary text-on-secondary border-2 border-b-4 border-on-surface rounded-md font-label text-label-lg px-4 py-3 flex items-center justify-center gap-2 transition-all duration-state-change ease-state-change active:translate-y-0.5 active:border-b-2 disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .stitch-btn-surface {
+    @apply bg-surface-container-lowest text-on-surface border-2 border-b-4 border-on-surface rounded-md font-label text-label-lg px-4 py-3 flex items-center justify-center gap-2 transition-all duration-state-change ease-state-change active:translate-y-0.5 active:border-b-2 disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .stitch-input {
+    @apply w-full bg-surface-container-lowest text-on-surface placeholder:text-outline border-2 border-outline-variant focus:border-primary focus:outline-none rounded-md px-3.5 py-2.5 text-body-md transition-colors duration-state-change;
+  }
+}
+
+/* Ajustes visuales para Leaflet en móvil y modo oscuro */
+.leaflet-container {
+  font-family: 'Capriola', sans-serif;
+  background-color: var(--color-surface-container);
+  z-index: 1;
+}
+
+.dark .leaflet-tile-pane {
+  filter: brightness(0.88) contrast(1.06) saturate(0.85);
+}
+
+.leaflet-control-attribution {
+  font-family: 'Sono', monospace !important;
+  font-size: 9px !important;
+  background: rgba(250, 248, 255, 0.78) !important;
+  color: #43493B !important;
+  border-radius: 6px 0 0 0;
+  padding: 2px 6px !important;
+}
+
+.dark .leaflet-control-attribution {
+  background: rgba(17, 19, 26, 0.78) !important;
+  color: #C3C9B6 !important;
+}
+
+.jardin-marker-wrapper {
+  background: transparent;
+  border: none;
+}
+
+@keyframes sheetSlideUp {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+/* Safe area padding for mobile bottom bar */
+.pb-safe {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}

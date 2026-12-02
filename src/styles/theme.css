@@ -1,0 +1,110 @@
+/*
+ * Sistema de Diseño Google Stitch — Jardín Secreto
+ * Tokens semánticos mediante variables CSS para modo claro y oscuro.
+ */
+
+:root {
+  --color-primary: #3C670D;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #538127;
+  --color-on-primary-container: #F9FFEB;
+
+  --color-secondary: #7031D9;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #8A50F3;
+  --color-on-secondary-container: #FFFBFF;
+
+  --color-tertiary: #904900;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #B45D03;
+  --color-on-tertiary-container: #FFFBFF;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-background: #FAF8FF;
+  --color-on-background: #191B23;
+  --color-surface: #FAF8FF;
+  --color-surface-dim: #D8D9E4;
+  --color-surface-bright: #FAF8FF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F2F3FE;
+  --color-surface-container: #ECEDF8;
+  --color-surface-container-high: #E7E7F2;
+  --color-surface-container-highest: #E1E2EC;
+  --color-on-surface: #191B23;
+  --color-surface-variant: #DFE5D2;
+  --color-on-surface-variant: #43493B;
+  --color-outline: #737969;
+  --color-outline-variant: #C3C9B6;
+  --color-inverse-surface: #2E3038;
+  --color-inverse-on-surface: #EFF0FB;
+  --color-inverse-primary: #A2D571;
+
+  --color-lilac: #6D4EA1;
+  --color-on-lilac: #FFFFFF;
+  --color-lilac-container: #ECDCFF;
+  --color-on-lilac-container: #270057;
+
+  --color-deep-indigo: #5D51AE;
+  --color-on-deep-indigo: #FFFFFF;
+  --color-deep-indigo-container: #E5DEFF;
+  --color-on-deep-indigo-container: #180064;
+
+  --border-tactile: #191B23;
+}
+
+.dark {
+  --color-primary: #A2D571;
+  --color-on-primary: #1C3700;
+  --color-primary-container: #6F9E41;
+  --color-on-primary-container: #0A1A00;
+
+  --color-secondary: #D3BBFF;
+  --color-on-secondary: #3F008E;
+  --color-secondary-container: #5C0EC5;
+  --color-on-secondary-container: #C7AAFF;
+
+  --color-tertiary: #FFB783;
+  --color-on-tertiary: #4F2500;
+  --color-tertiary-container: #D77825;
+  --color-on-tertiary-container: #281000;
+
+  --color-error: #FFB4AB;
+  --color-on-error: #690005;
+  --color-error-container: #93000A;
+  --color-on-error-container: #FFDAD6;
+
+  --color-background: #11131A;
+  --color-on-background: #E1E2EC;
+  --color-surface: #11131A;
+  --color-surface-dim: #11131A;
+  --color-surface-bright: #373941;
+  --color-surface-container-lowest: #0B0E15;
+  --color-surface-container-low: #191B23;
+  --color-surface-container: #1D1F27;
+  --color-surface-container-high: #272A32;
+  --color-surface-container-highest: #32343D;
+  --color-on-surface: #E1E2EC;
+  --color-surface-variant: #43493B;
+  --color-on-surface-variant: #C3C9B6;
+  --color-outline: #8D9382;
+  --color-outline-variant: #43493B;
+  --color-inverse-surface: #E1E2EC;
+  --color-inverse-on-surface: #2E3038;
+  --color-inverse-primary: #3E6910;
+
+  --color-lilac: #D5BAFF;
+  --color-on-lilac: #3D1C6F;
+  --color-lilac-container: #543587;
+  --color-on-lilac-container: #ECDCFF;
+
+  --color-deep-indigo: #C8BFFF;
+  --color-on-deep-indigo: #2E1E7D;
+  --color-deep-indigo-container: #453894;
+  --color-on-deep-indigo-container: #E5DEFF;
+
+  --border-tactile: #43493B;
+}
